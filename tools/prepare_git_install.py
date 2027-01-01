@@ -80,7 +80,7 @@ def prepare(root):
         shutil.copytree(stage / 'export/yunohost', stage / 'yunohost')
         for name in TREES:
             # Los avisos contienen módulos Go con @version; deben quedar fuera de ./... .
-            (stage / name / 'go.mod').write_text('module headscale-gateway-install-' + name + '\n\ngo 1.27.4\n')
+            (stage / name / 'go.mod').write_text('module headscale-gateway-install-' + name + '\n\ngo 1.27.5\n')
         after = input_hashes(root)
         if before != after:
             raise ValueError('Sources changed during build; no installable files were replaced')

@@ -94,7 +94,7 @@ El 443 de tsnet y el puerto del listener LAN son cosas distintas. La resolución
 - Para funciones de inventario/administración: clave REST de Headscale. Una clave de alta de nodos no la sustituye.
 - Para publicación DNS automática: credenciales del proveedor y permisos sobre la zona elegida.
 - Windows 11 x64 o Linux x64 para las distribuciones de bandeja preparadas. Linux necesita sesión gráfica y soporte de bandeja de su escritorio.
-- Para compilar: versión de Go indicada en `src/go.mod` (actualmente 1.27.4), Python 3.11 o posterior para herramientas de validación y Node.js 22 o compatible para pruebas/cliente.
+- Para compilar: versión de Go indicada en `src/go.mod` (actualmente 1.27.5), Python 3.11 o posterior para herramientas de validación y Node.js 22 o compatible para pruebas/cliente.
 
 Los binarios de servidor no necesitan Node.js. La mini GUI empaquetada incluye Electron; conserva todos sus archivos juntos. macOS tiene código y compilaciones del servidor; la GUI macOS no forma parte de la entrega probada.
 

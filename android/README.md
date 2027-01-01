@@ -1,7 +1,7 @@
 # Headscale Gateway para Android
 
-La entrega común **1.4.20** utiliza el motor Go compartido y `versionCode`
-`10040200`. GitHub Actions construye el APK directo con la firma estable, el
+La entrega común **1.4.21** utiliza el motor Go compartido y `versionCode`
+`10040210`. GitHub Actions construye el APK directo con la firma estable, el
 APK F-Droid sin firma y el AAB validado. Play Store continúa solo preparado;
 no se crea una ficha ni se envía la aplicación a las tiendas.
 

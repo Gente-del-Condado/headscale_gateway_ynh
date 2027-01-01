@@ -9,7 +9,7 @@ Licencia del código propio: **AGPL-3.0-only**, con el alcance de `NOTICE` y los
 términos de `LICENSE`. Los componentes de terceros conservan sus licencias;
 sus avisos acompañan al paquete en `notices/third_party/`.
 
-Extrae `source.tar.gz` en una carpeta vacía. Desde esa carpeta, con Go 1.27.4:
+Extrae `source.tar.gz` en una carpeta vacía. Desde esa carpeta, con Go 1.27.5:
 
 ```bash
 CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=vendor -buildvcs=false -trimpath -o headscale-gateway-linux-amd64 .

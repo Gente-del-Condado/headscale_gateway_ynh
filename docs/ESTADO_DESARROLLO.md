@@ -1,18 +1,65 @@
 # Estado de desarrollo y siguiente entrega
 
-## 1.4.20: donativos Ko-fi preparados para publicación
+## 1.4.21: mantenimiento de dependencias
+
+Actualiza Tailscale/tsnet de 1.104.0 a 1.106.7. El cliente VPN está integrado
+en el ejecutable del Gateway; actualizar el cliente Tailscale del anfitrión no
+cambia esta biblioteca. No se modifican las funciones, API, rutas ni formatos
+de persistencia del proyecto. Se recompilan motor e instaladores comunes.
+
+Las trece alertas abiertas de Dependabot corresponden a las herramientas npm
+de la bandeja. Se actualiza el empaquetador a 20.3.1, cross-spawn a 7.1.2,
+semver a 7.8.6, glob a 15.0.21, minimatch a 11.0.33 y
+@isaacs/nonrecursive-glob-match a 1.1.15. Electron 45.0.0 y el lock de sus
+fuentes permanecen iguales. La auditoría npm completa devuelve cero avisos.
+
+La comprobación Go detectó además seis avisos en la biblioteca estándar y
+x/net. Se compila con Go 1.27.5, x/net 0.64.0 y x/crypto 0.60.0.
+Pasan la verificación completa, la auditoría Go por módulos y símbolos sin
+avisos, las 26 pruebas del controlador de releases, 31 de la tienda HA y 14
+de F-Droid, y el manual estricto (51 páginas, 3308 enlaces locales). Se han
+empaquetado las bandejas Linux/Windows. Android compila ambos motores y su APK
+F-Droid sin firmar; Lint no tiene errores, aunque conserva avisos existentes.
+No había tablet conectada y no se atribuye una prueba física a esa compilación.
+
+Un Headscale 0.29.7 aislado acepta dos clientes tsnet 1.106.7: pasan registro,
+TCP, UDP y reconexión conservando la identidad. La prueba ACME DNS-01 con
+Technitium verifica emisión y renovación de nodo y wildcard y limpieza de TXT.
+
+La VM YunoHost amd64 se arrancó una sola vez con su kernel anterior 6.1.0-54,
+sin modificar RAM, CPU ni red. Pasó la actualización real 1.4.20~ynh1 a
+1.4.21~ynh1: seis servicios, 37 ajustes, nueve plantillas, cinco metadatos
+cifrados y los seis archivos privados existentes, incluida la clave maestra,
+conservaron su contenido; también startup.json y sus permisos. SQLite íntegra,
+panel y API correctos, autorización NSS/proxy y bloqueos negativos comprobados,
+nginx válido y HTTPS con la CA preexistente. No se inició sesión interactiva
+en el navegador y esa instalación de laboratorio no está conectada a la VPN.
+El candidato usa los mismos recursos y SHA-256 mediante loopback mientras no
+existe su release pública. El primer intento falló por una ruta del servidor
+temporal y se revirtió; el segundo completó la actualización sin adaptar APT
+ni los scripts del paquete. La aceptación Windows nativa y la comprobación del
+contenedor HA son requisitos adicionales de la revisión antes de publicar;
+sus resultados se consultan en el flujo público de validación del candidato.
+Las solicitudes Dependabot de GitHub sirven como referencia; no se fusionan
+en el espejo. La entrega requiere solicitud de fusión en Forgejo. Play Store
+permanece solo preparado.
+
+## 1.4.20: donativos Ko-fi publicados
 
 Acerca de → Donativos enlaza a `https://ko-fi.com/gentedelcondado` con un enlace
 HTML del panel común. Android utiliza su apertura de enlaces externos existente.
 No se incorporan widgets, credenciales ni procesamiento de pagos. Incluye el
 texto en español e inglés y la explicación en el manual. Se prepara la versión
-común 1.4.20 para publicación por solicitud de fusión en Forgejo. La recepción
-automática en los destinos públicos se verifica tras publicar la release estable.
+común 1.4.20, publicada por la solicitud #53 de Forgejo. El compilador se inició
+manualmente por autorización del usuario tras retrasarse la consulta programada.
 
 La entrega combinada con main supera la verificación completa, 26 pruebas del
 controlador público y 31 de la tienda, además del manual estricto (51 páginas y
-3306 enlaces locales). La subida SSH requiere la clave de Forgejo cargada; no
-se ha creado aún la release estable de 1.4.20.
+3306 enlaces locales). Se han verificado las 24 descargas públicas, la firma APK,
+fuentes con Ko-fi, versiones de paquetes y tiendas, GHCR amd64/arm64 y ambas webs
+del manual. F-Droid encontró un 403 por límite anónimo de API: su controlador
+utiliza ahora GITHUB_TOKEN solo para la API propia y lo retira en redirecciones.
+Pasan 14 pruebas del controlador F-Droid; el índice se valida tras desplegar.
 
 Validación: verificación completa correcta (102 pruebas Python, 43 del panel,
 5 de escritorio, pruebas Go, vet y compilación), referencia e i18n actualizados,

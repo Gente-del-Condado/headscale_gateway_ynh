@@ -52,7 +52,7 @@ def export(output, archives=True):
     output.mkdir(parents=True, exist_ok=True)
     # Separa los repositorios y avisos exportados del recorrido ./... del módulo
     # Go padre cuando la salida está dentro del directorio de fuentes.
-    (output / 'go.mod').write_text('module headscale-gateway-platform-artifacts\n\ngo 1.27.4\n')
+    (output / 'go.mod').write_text('module headscale-gateway-platform-artifacts\n\ngo 1.27.5\n')
     with tempfile.TemporaryDirectory(prefix='hgw-platforms-') as temporary:
         stage = Path(temporary)
         ha = stage / 'homeassistant'

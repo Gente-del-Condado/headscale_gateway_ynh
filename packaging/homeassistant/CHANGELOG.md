@@ -1,3 +1,10 @@
+# 1.4.21
+
+- Actualiza el cliente integrado Tailscale/tsnet a 1.106.7.
+- Compila con Go 1.27.5 e incorpora x/net 0.64.0 y sus dependencias compatibles.
+- Corrige las dependencias de empaquetado de la bandeja; Electron y sus fuentes correspondientes no cambian.
+- Conserva las funciones, configuración persistente, credenciales e identidad del nodo.
+
 # 1.4.18
 
 - Perfil AppArmor propio en enforce; clasificación 7/8 comprobada en HAOS amd64 y ARM64 emulado.

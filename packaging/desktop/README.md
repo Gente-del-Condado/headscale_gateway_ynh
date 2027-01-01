@@ -3,6 +3,22 @@
 Cada distribución Windows x64 y Linux x64 de Gateway-Tray incluye `legal/`.
 Conserva esa carpeta completa junto con el ejecutable al redistribuirlo.
 
+## Mantenimiento de dependencias en 1.4.21
+
+La bandeja conserva Electron 45.0.0 y su conjunto de fuentes correspondiente.
+El empaquetador pasa a 20.3.1. El lock npm incorpora cross-spawn 7.1.2,
+semver 7.8.6, glob 15.0.21, minimatch 11.0.33 y
+@isaacs/nonrecursive-glob-match 1.1.15. Las restricciones `overrides` de glob
+y minimatch deben revisarse juntas: las versiones antiguas bloqueaban las
+correcciones de Dependabot. No ejecutes `npm audit fix --force` sin revisar
+el árbol: puede proponer retroceder a otra versión mayor del empaquetador.
+
+Comprueba también las dependencias de desarrollo con
+`npm audit --include=dev --audit-level=low`, las pruebas de la bandeja y el
+empaquetado Linux/Windows. Actualizar estas herramientas no cambia la base de
+datos ni requiere configurar de nuevo un Gateway. Los cambios se tramitan en
+Forgejo y después se replican a GitHub.
+
 ## Descargas públicas ligeras
 
 Las entregas públicas separan el instalador del conjunto de fuentes común a
