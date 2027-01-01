@@ -122,11 +122,35 @@
   },
   {
     "ecosystem": "Go",
+    "name": "cloud.google.com/go/firestore",
+    "version": "v1.22.0",
+    "linked_server_or_helper": false,
+    "notices": [
+      "third_party/go/cloud.google.com/go/firestore@v1.22.0/LICENSE"
+    ],
+    "license_hints": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "ecosystem": "Go",
     "name": "cloud.google.com/go/iam",
     "version": "v1.7.0",
     "linked_server_or_helper": false,
     "notices": [
       "third_party/go/cloud.google.com/go/iam@v1.7.0/LICENSE"
+    ],
+    "license_hints": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "ecosystem": "Go",
+    "name": "cloud.google.com/go/longrunning",
+    "version": "v0.9.0",
+    "linked_server_or_helper": false,
+    "notices": [
+      "third_party/go/cloud.google.com/go/longrunning@v0.9.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -171,10 +195,10 @@
   {
     "ecosystem": "Go",
     "name": "codeberg.org/chavacava/garif",
-    "version": "v0.2.0",
+    "version": "v0.2.1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/codeberg.org/chavacava/garif@v0.2.0/LICENSE"
+      "third_party/go/codeberg.org/chavacava/garif@v0.2.1/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -221,10 +245,10 @@
   {
     "ecosystem": "Go",
     "name": "dev.gaijin.team/go/exhaustruct/v5",
-    "version": "v5.0.3",
+    "version": "v5.2.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/dev.gaijin.team/go/exhaustruct/v5@v5.0.3/LICENSE"
+      "third_party/go/dev.gaijin.team/go/exhaustruct/v5@v5.2.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -283,10 +307,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/4meepo/tagalign",
-    "version": "v1.4.3",
+    "version": "v1.4.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/4meepo/tagalign@v1.4.3/LICENSE"
+      "third_party/go/github.com/4meepo/tagalign@v1.4.4/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -645,11 +669,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/alecthomas/go-check-sumtype",
-    "version": "v0.3.1",
+    "version": "v0.5.1-0.20260828200218-ae6904d28606",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/alecthomas/go-check-sumtype@v0.3.1/COPYING",
-      "third_party/go/github.com/alecthomas/go-check-sumtype@v0.3.1/LICENSE-MIT"
+      "third_party/go/github.com/alecthomas/go-check-sumtype@v0.5.1-0.20260828200218-ae6904d28606/COPYING",
+      "third_party/go/github.com/alecthomas/go-check-sumtype@v0.5.1-0.20260828200218-ae6904d28606/LICENSE-MIT"
     ],
     "license_hints": [
       "MIT",
@@ -818,13 +842,13 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2",
-    "version": "v1.46.0",
+    "version": "v1.47.3",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.46.0/.github/workflows/license-check.yml",
-      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.46.0/LICENSE.txt",
-      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.46.0/NOTICE.txt",
-      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.46.0/internal/sync/singleflight/LICENSE"
+      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.47.3/.github/workflows/license-check.yml",
+      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.47.3/LICENSE.txt",
+      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.47.3/NOTICE.txt",
+      "third_party/go/github.com/aws/aws-sdk-go-v2@v1.47.3/internal/sync/singleflight/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -846,10 +870,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/config",
-    "version": "v1.33.3",
+    "version": "v1.33.9",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/config@v1.33.3/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/config@v1.33.9/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -858,10 +882,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/credentials",
-    "version": "v1.20.3",
+    "version": "v1.20.9",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/credentials@v1.20.3/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/credentials@v1.20.9/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -870,10 +894,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
-    "version": "v1.19.2",
+    "version": "v1.20.3",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/feature/ec2/imds@v1.19.2/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/feature/ec2/imds@v1.20.3/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -894,10 +918,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
-    "version": "v1.5.2",
+    "version": "v1.5.6",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/configsources@v1.5.2/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/configsources@v1.5.6/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -906,10 +930,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
-    "version": "v2.8.2",
+    "version": "v2.8.6",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2@v2.8.2/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2@v2.8.6/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -918,10 +942,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
-    "version": "v1.5.2",
+    "version": "v1.5.6",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/v4a@v1.5.2/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/internal/v4a@v1.5.6/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -942,10 +966,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
-    "version": "v1.13.19",
+    "version": "v1.13.21",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding@v1.13.19/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding@v1.13.21/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -966,10 +990,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
-    "version": "v1.14.2",
+    "version": "v1.14.6",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url@v1.14.2/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url@v1.14.6/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -1002,10 +1026,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/signin",
-    "version": "v1.9.0",
+    "version": "v1.10.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/signin@v1.9.0/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/signin@v1.10.4/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -1026,10 +1050,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/sso",
-    "version": "v1.37.0",
+    "version": "v1.38.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/sso@v1.37.0/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/sso@v1.38.4/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -1038,10 +1062,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
-    "version": "v1.42.0",
+    "version": "v1.43.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/ssooidc@v1.42.0/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/ssooidc@v1.43.4/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -1050,10 +1074,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/aws-sdk-go-v2/service/sts",
-    "version": "v1.49.0",
+    "version": "v1.51.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/aws-sdk-go-v2/service/sts@v1.49.0/LICENSE.txt"
+      "third_party/go/github.com/aws/aws-sdk-go-v2/service/sts@v1.51.4/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -1062,13 +1086,13 @@
   {
     "ecosystem": "Go",
     "name": "github.com/aws/smithy-go",
-    "version": "v1.28.1",
+    "version": "v1.28.5",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/aws/smithy-go@v1.28.1/LICENSE",
-      "third_party/go/github.com/aws/smithy-go@v1.28.1/NOTICE",
-      "third_party/go/github.com/aws/smithy-go@v1.28.1/internal/sync/singleflight/LICENSE",
-      "third_party/go/github.com/aws/smithy-go@v1.28.1/transport/http/protocol/internal/json/internal/stdlib/LICENSE"
+      "third_party/go/github.com/aws/smithy-go@v1.28.5/LICENSE",
+      "third_party/go/github.com/aws/smithy-go@v1.28.5/NOTICE",
+      "third_party/go/github.com/aws/smithy-go@v1.28.5/internal/sync/singleflight/LICENSE",
+      "third_party/go/github.com/aws/smithy-go@v1.28.5/transport/http/protocol/internal/json/internal/stdlib/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -1217,19 +1241,6 @@
     ],
     "license_hints": [
       "MIT"
-    ]
-  },
-  {
-    "ecosystem": "Go",
-    "name": "github.com/bradfitz/go-tool-cache",
-    "version": "v0.0.0-20260919185303-c660171c910c",
-    "linked_server_or_helper": false,
-    "notices": [
-      "third_party/go/github.com/bradfitz/go-tool-cache@v0.0.0-20260919185303-c660171c910c/LICENSE"
-    ],
-    "license_hints": [
-      "BSD-2-Clause",
-      "BSD-3-Clause"
     ]
   },
   {
@@ -1892,10 +1903,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/creack/pty",
-    "version": "v1.1.24",
+    "version": "v1.1.25-0.20260601142114-9246436fffe8",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/creack/pty@v1.1.24/LICENSE"
+      "third_party/go/github.com/creack/pty@v1.1.25-0.20260601142114-9246436fffe8/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -2422,10 +2433,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/ghostiam/protogetter",
-    "version": "v0.3.21",
+    "version": "v1.0.1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/ghostiam/protogetter@v0.3.21/LICENSE"
+      "third_party/go/github.com/ghostiam/protogetter@v1.0.1/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -2458,10 +2469,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/go-critic/go-critic",
-    "version": "v0.14.4",
+    "version": "v0.15.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/go-critic/go-critic@v0.14.4/LICENSE"
+      "third_party/go/github.com/go-critic/go-critic@v0.15.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -2569,10 +2580,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/go-logr/logr",
-    "version": "v1.4.3",
+    "version": "v1.4.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/go-logr/logr@v1.4.3/LICENSE"
+      "third_party/go/github.com/go-logr/logr@v1.4.4/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -3002,10 +3013,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/godoc-lint/godoc-lint",
-    "version": "v0.11.2",
+    "version": "v0.11.4",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/godoc-lint/godoc-lint@v0.11.2/LICENSE"
+      "third_party/go/github.com/godoc-lint/godoc-lint@v0.11.4/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -3014,10 +3025,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gofrs/flock",
-    "version": "v0.13.0",
+    "version": "v0.13.1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gofrs/flock@v0.13.0/LICENSE"
+      "third_party/go/github.com/gofrs/flock@v0.13.1/LICENSE"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3053,11 +3064,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gokrazy/firmware",
-    "version": "v0.0.0-20260916135839-f966a2e0e4b0",
+    "version": "v0.0.0-20261117115341-d8b761d7b4ca",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gokrazy/firmware@v0.0.0-20260916135839-f966a2e0e4b0/LICENSE",
-      "third_party/go/github.com/gokrazy/firmware@v0.0.0-20260916135839-f966a2e0e4b0/LICENSE.broadcom"
+      "third_party/go/github.com/gokrazy/firmware@v0.0.0-20261117115341-d8b761d7b4ca/LICENSE",
+      "third_party/go/github.com/gokrazy/firmware@v0.0.0-20261117115341-d8b761d7b4ca/LICENSE.broadcom"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3108,11 +3119,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gokrazy/kernel.amd64",
-    "version": "v0.0.0-20260926085050-5a347b66f180",
+    "version": "v0.0.0-20261122110609-17ff614bf8bc",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gokrazy/kernel.amd64@v0.0.0-20260926085050-5a347b66f180/LICENSE",
-      "third_party/go/github.com/gokrazy/kernel.amd64@v0.0.0-20260926085050-5a347b66f180/LICENSE.linux"
+      "third_party/go/github.com/gokrazy/kernel.amd64@v0.0.0-20261122110609-17ff614bf8bc/LICENSE",
+      "third_party/go/github.com/gokrazy/kernel.amd64@v0.0.0-20261122110609-17ff614bf8bc/LICENSE.linux"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3124,11 +3135,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gokrazy/kernel.arm64",
-    "version": "v0.0.0-20260926085557-3998e71b7b1d",
+    "version": "v0.0.0-20261122124656-03045c240b24",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gokrazy/kernel.arm64@v0.0.0-20260926085557-3998e71b7b1d/LICENSE",
-      "third_party/go/github.com/gokrazy/kernel.arm64@v0.0.0-20260926085557-3998e71b7b1d/LICENSE.linux"
+      "third_party/go/github.com/gokrazy/kernel.arm64@v0.0.0-20261122124656-03045c240b24/LICENSE",
+      "third_party/go/github.com/gokrazy/kernel.arm64@v0.0.0-20261122124656-03045c240b24/LICENSE.linux"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3140,11 +3151,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gokrazy/kernel.rpi",
-    "version": "v0.0.0-20260911133309-2cbf751e3f2a",
+    "version": "v0.0.0-20261122104422-a4a58496f7f6",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gokrazy/kernel.rpi@v0.0.0-20260911133309-2cbf751e3f2a/LICENSE",
-      "third_party/go/github.com/gokrazy/kernel.rpi@v0.0.0-20260911133309-2cbf751e3f2a/LICENSE.linux"
+      "third_party/go/github.com/gokrazy/kernel.rpi@v0.0.0-20261122104422-a4a58496f7f6/LICENSE",
+      "third_party/go/github.com/gokrazy/kernel.rpi@v0.0.0-20261122104422-a4a58496f7f6/LICENSE.linux"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3156,11 +3167,11 @@
   {
     "ecosystem": "Go",
     "name": "github.com/gokrazy/rpi-eeprom",
-    "version": "v0.0.0-20260924082843-6a92fdda349c",
+    "version": "v0.0.0-20261118113622-fb3324aa4fc1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/gokrazy/rpi-eeprom@v0.0.0-20260924082843-6a92fdda349c/LICENSE",
-      "third_party/go/github.com/gokrazy/rpi-eeprom@v0.0.0-20260924082843-6a92fdda349c/LICENSE.eeprom"
+      "third_party/go/github.com/gokrazy/rpi-eeprom@v0.0.0-20261118113622-fb3324aa4fc1/LICENSE",
+      "third_party/go/github.com/gokrazy/rpi-eeprom@v0.0.0-20261118113622-fb3324aa4fc1/LICENSE.eeprom"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -3294,20 +3305,20 @@
   {
     "ecosystem": "Go",
     "name": "github.com/golangci/golangci-lint/v2",
-    "version": "v2.13.2",
+    "version": "v2.14.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/internal/go/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/internal/x/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/pkg/goformatters/gci/internal/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/dogsled/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/gochecknoglobals/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/gochecknoinits/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/gometalinter/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/lll/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/nakedret/LICENSE",
-      "third_party/go/github.com/golangci/golangci-lint/v2@v2.13.2/third_party/x_tools/LICENSE"
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/internal/go/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/internal/x/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/pkg/goformatters/gci/internal/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/dogsled/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/gochecknoglobals/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/gochecknoinits/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/gometalinter/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/lll/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/nakedret/LICENSE",
+      "third_party/go/github.com/golangci/golangci-lint/v2@v2.14.0/third_party/x_tools/LICENSE"
     ],
     "license_hints": [
       "AGPL",
@@ -3468,6 +3479,19 @@
     "linked_server_or_helper": false,
     "notices": [
       "third_party/go/github.com/google/go-github/v82@v82.0.0/LICENSE"
+    ],
+    "license_hints": [
+      "BSD-2-Clause",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "ecosystem": "Go",
+    "name": "github.com/google/go-github/v84",
+    "version": "v84.0.0",
+    "linked_server_or_helper": false,
+    "notices": [
+      "third_party/go/github.com/google/go-github/v84@v84.0.0/LICENSE"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -4029,18 +4053,6 @@
   },
   {
     "ecosystem": "Go",
-    "name": "github.com/illarion/gonotify/v3",
-    "version": "v3.0.2",
-    "linked_server_or_helper": false,
-    "notices": [
-      "third_party/go/github.com/illarion/gonotify/v3@v3.0.2/LICENSE"
-    ],
-    "license_hints": [
-      "MIT"
-    ]
-  },
-  {
-    "ecosystem": "Go",
     "name": "github.com/inconshreveable/mousetrap",
     "version": "v1.1.0",
     "linked_server_or_helper": false,
@@ -4562,10 +4574,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/ldez/gomoddirectives",
-    "version": "v0.9.0",
+    "version": "v0.10.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/ldez/gomoddirectives@v0.9.0/LICENSE"
+      "third_party/go/github.com/ldez/gomoddirectives@v0.10.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -4599,10 +4611,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/ldez/tagliatelle",
-    "version": "v0.7.2",
+    "version": "v0.8.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/ldez/tagliatelle@v0.7.2/LICENSE"
+      "third_party/go/github.com/ldez/tagliatelle@v0.8.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -4966,10 +4978,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/mgechev/revive",
-    "version": "v1.15.0",
+    "version": "v1.17.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/mgechev/revive@v1.15.0/LICENSE"
+      "third_party/go/github.com/mgechev/revive@v1.17.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -5296,10 +5308,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/nishanths/exhaustive",
-    "version": "v0.12.0",
+    "version": "v0.13.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/nishanths/exhaustive@v0.12.0/LICENSE"
+      "third_party/go/github.com/nishanths/exhaustive@v0.13.0/LICENSE"
     ],
     "license_hints": [
       "BSD-2-Clause"
@@ -5690,10 +5702,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/raeperd/recvcheck",
-    "version": "v0.3.0",
+    "version": "v0.3.1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/raeperd/recvcheck@v0.3.0/LICENSE"
+      "third_party/go/github.com/raeperd/recvcheck@v0.3.1/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -5910,10 +5922,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/securego/gosec/v2",
-    "version": "v2.28.0",
+    "version": "v2.29.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/securego/gosec/v2@v2.28.0/LICENSE.txt"
+      "third_party/go/github.com/securego/gosec/v2@v2.29.0/LICENSE.txt"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -5970,10 +5982,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/sirupsen/logrus",
-    "version": "v1.10.1",
+    "version": "v1.10.2",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/sirupsen/logrus@v1.10.1/LICENSE"
+      "third_party/go/github.com/sirupsen/logrus@v1.10.2/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6043,10 +6055,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/sourcegraph/go-diff",
-    "version": "v0.8.0",
+    "version": "v0.9.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/sourcegraph/go-diff@v0.8.0/LICENSE"
+      "third_party/go/github.com/sourcegraph/go-diff@v0.9.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6242,10 +6254,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/tailscale/gliderssh",
-    "version": "v0.3.4-0.20260716005906-1a0f895faf28",
+    "version": "v0.3.4-0.20261026144310-31f7cf365d3a",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/tailscale/gliderssh@v0.3.4-0.20260716005906-1a0f895faf28/LICENSE"
+      "third_party/go/github.com/tailscale/gliderssh@v0.3.4-0.20261026144310-31f7cf365d3a/LICENSE"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -6308,10 +6320,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/tailscale/mkctr",
-    "version": "v0.0.0-20260902181255-cbad597122da",
+    "version": "v0.0.0-20261007195620-6c992949fa64",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/tailscale/mkctr@v0.0.0-20260902181255-cbad597122da/LICENSE"
+      "third_party/go/github.com/tailscale/mkctr@v0.0.0-20261007195620-6c992949fa64/LICENSE"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -6373,6 +6385,19 @@
   },
   {
     "ecosystem": "Go",
+    "name": "github.com/tailscale/tb",
+    "version": "v0.0.0-20261001153419-d666f92605bc",
+    "linked_server_or_helper": false,
+    "notices": [
+      "third_party/go/github.com/tailscale/tb@v0.0.0-20261001153419-d666f92605bc/LICENSE"
+    ],
+    "license_hints": [
+      "BSD-2-Clause",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "ecosystem": "Go",
     "name": "github.com/tailscale/ts-gokrazy",
     "version": "v0.0.0-20260630224145-b83088f2e52e",
     "linked_server_or_helper": false,
@@ -6414,10 +6439,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/tailscale/wireguard-go",
-    "version": "v0.0.0-20260928213032-417aef361226",
+    "version": "v0.0.0-20261204003109-5d2f71d36889",
     "linked_server_or_helper": true,
     "notices": [
-      "third_party/go/github.com/tailscale/wireguard-go@v0.0.0-20260928213032-417aef361226/LICENSE"
+      "third_party/go/github.com/tailscale/wireguard-go@v0.0.0-20261204003109-5d2f71d36889/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6477,10 +6502,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/timakin/bodyclose",
-    "version": "v0.0.0-20260129054331-73d1f95b84b4",
+    "version": "v0.0.0-20260723120731-857993a2939c",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/timakin/bodyclose@v0.0.0-20260129054331-73d1f95b84b4/LICENSE"
+      "third_party/go/github.com/timakin/bodyclose@v0.0.0-20260723120731-857993a2939c/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6489,10 +6514,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/timonwong/loggercheck",
-    "version": "v0.11.0",
+    "version": "v0.12.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/timonwong/loggercheck@v0.11.0/LICENSE"
+      "third_party/go/github.com/timonwong/loggercheck@v0.12.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6698,10 +6723,10 @@
   {
     "ecosystem": "Go",
     "name": "github.com/xo/terminfo",
-    "version": "v0.0.0-20220910002029-abceb7e1c41e",
+    "version": "v1.0.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e/LICENSE"
+      "third_party/go/github.com/xo/terminfo@v1.0.0/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6842,10 +6867,10 @@
   {
     "ecosystem": "Go",
     "name": "go.augendre.info/fatcontext",
-    "version": "v0.10.0",
+    "version": "v0.10.1",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/go.augendre.info/fatcontext@v0.10.0/LICENSE"
+      "third_party/go/go.augendre.info/fatcontext@v0.10.1/LICENSE"
     ],
     "license_hints": [
       "MIT"
@@ -6918,10 +6943,10 @@
   {
     "ecosystem": "Go",
     "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
-    "version": "v0.69.0",
+    "version": "v0.70.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.69.0/LICENSE"
+      "third_party/go/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.70.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -6932,10 +6957,10 @@
   {
     "ecosystem": "Go",
     "name": "go.opentelemetry.io/otel",
-    "version": "v1.44.0",
+    "version": "v1.45.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/go.opentelemetry.io/otel@v1.44.0/LICENSE"
+      "third_party/go/go.opentelemetry.io/otel@v1.45.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -6946,10 +6971,10 @@
   {
     "ecosystem": "Go",
     "name": "go.opentelemetry.io/otel/metric",
-    "version": "v1.44.0",
+    "version": "v1.45.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/go.opentelemetry.io/otel/metric@v1.44.0/LICENSE"
+      "third_party/go/go.opentelemetry.io/otel/metric@v1.45.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -6988,10 +7013,10 @@
   {
     "ecosystem": "Go",
     "name": "go.opentelemetry.io/otel/trace",
-    "version": "v1.44.0",
+    "version": "v1.45.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/go.opentelemetry.io/otel/trace@v1.44.0/LICENSE"
+      "third_party/go/go.opentelemetry.io/otel/trace@v1.45.0/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -7104,11 +7129,11 @@
   {
     "ecosystem": "Go",
     "name": "golang.org/x/crypto",
-    "version": "v0.59.0",
+    "version": "v0.60.0",
     "linked_server_or_helper": true,
     "notices": [
-      "third_party/go/golang.org/x/crypto@v0.59.0/LICENSE",
-      "third_party/go/golang.org/x/crypto@v0.59.0/PATENTS"
+      "third_party/go/golang.org/x/crypto@v0.60.0/LICENSE",
+      "third_party/go/golang.org/x/crypto@v0.60.0/PATENTS"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -7175,11 +7200,11 @@
   {
     "ecosystem": "Go",
     "name": "golang.org/x/mod",
-    "version": "v0.42.0",
+    "version": "v0.43.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/golang.org/x/mod@v0.42.0/LICENSE",
-      "third_party/go/golang.org/x/mod@v0.42.0/PATENTS"
+      "third_party/go/golang.org/x/mod@v0.43.0/LICENSE",
+      "third_party/go/golang.org/x/mod@v0.43.0/PATENTS"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -7190,11 +7215,11 @@
   {
     "ecosystem": "Go",
     "name": "golang.org/x/net",
-    "version": "v0.62.0",
+    "version": "v0.64.0",
     "linked_server_or_helper": true,
     "notices": [
-      "third_party/go/golang.org/x/net@v0.62.0/LICENSE",
-      "third_party/go/golang.org/x/net@v0.62.0/PATENTS"
+      "third_party/go/golang.org/x/net@v0.64.0/LICENSE",
+      "third_party/go/golang.org/x/net@v0.64.0/PATENTS"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -7248,11 +7273,11 @@
   {
     "ecosystem": "Go",
     "name": "golang.org/x/telemetry",
-    "version": "v0.0.0-20260908163034-4bcc4b2ee518",
+    "version": "v0.0.0-20261009151841-97e8ea77aa2a",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/golang.org/x/telemetry@v0.0.0-20260908163034-4bcc4b2ee518/LICENSE",
-      "third_party/go/golang.org/x/telemetry@v0.0.0-20260908163034-4bcc4b2ee518/PATENTS"
+      "third_party/go/golang.org/x/telemetry@v0.0.0-20261009151841-97e8ea77aa2a/LICENSE",
+      "third_party/go/golang.org/x/telemetry@v0.0.0-20261009151841-97e8ea77aa2a/PATENTS"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -7512,19 +7537,6 @@
   },
   {
     "ecosystem": "Go",
-    "name": "gopkg.in/square/go-jose.v2",
-    "version": "v2.6.0",
-    "linked_server_or_helper": false,
-    "notices": [
-      "third_party/go/gopkg.in/square/go-jose.v2@v2.6.0/LICENSE",
-      "third_party/go/gopkg.in/square/go-jose.v2@v2.6.0/json/LICENSE"
-    ],
-    "license_hints": [
-      "Apache-2.0"
-    ]
-  },
-  {
-    "ecosystem": "Go",
     "name": "gopkg.in/warnings.v0",
     "version": "v0.1.2",
     "linked_server_or_helper": false,
@@ -7581,10 +7593,10 @@
   {
     "ecosystem": "Go",
     "name": "gvisor.dev/gvisor",
-    "version": "v0.0.0-20260915211658-a6f909f08a72",
+    "version": "v0.0.0-20261117040555-0303b2605d5e",
     "linked_server_or_helper": true,
     "notices": [
-      "third_party/go/gvisor.dev/gvisor@v0.0.0-20260915211658-a6f909f08a72/LICENSE"
+      "third_party/go/gvisor.dev/gvisor@v0.0.0-20261117040555-0303b2605d5e/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0",
@@ -8042,11 +8054,11 @@
   {
     "ecosystem": "Go",
     "name": "mvdan.cc/gofumpt",
-    "version": "v0.11.0",
+    "version": "v0.12.0",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/mvdan.cc/gofumpt@v0.11.0/LICENSE",
-      "third_party/go/mvdan.cc/gofumpt@v0.11.0/LICENSE.google"
+      "third_party/go/mvdan.cc/gofumpt@v0.12.0/LICENSE",
+      "third_party/go/mvdan.cc/gofumpt@v0.12.0/LICENSE.google"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -8069,11 +8081,11 @@
   {
     "ecosystem": "Go",
     "name": "oras.land/oras-go/v2",
-    "version": "v2.6.1",
+    "version": "v2.6.2",
     "linked_server_or_helper": false,
     "notices": [
-      "third_party/go/oras.land/oras-go/v2@v2.6.1/.github/workflows/license-checker.yml",
-      "third_party/go/oras.land/oras-go/v2@v2.6.1/LICENSE"
+      "third_party/go/oras.land/oras-go/v2@v2.6.2/.github/workflows/license-checker.yml",
+      "third_party/go/oras.land/oras-go/v2@v2.6.2/LICENSE"
     ],
     "license_hints": [
       "Apache-2.0"
@@ -8226,15 +8238,15 @@
   {
     "ecosystem": "Go",
     "name": "tailscale.com",
-    "version": "v1.104.0",
+    "version": "v1.106.7",
     "linked_server_or_helper": true,
     "notices": [
-      "third_party/go/tailscale.com@v1.104.0/LICENSE",
-      "third_party/go/tailscale.com@v1.104.0/PATENTS",
-      "third_party/go/tailscale.com@v1.104.0/derp/xdp/headers/LICENSE.BSD-2-Clause",
-      "third_party/go/tailscale.com@v1.104.0/license_test.go",
-      "third_party/go/tailscale.com@v1.104.0/tempfork/spf13/cobra/LICENSE.txt",
-      "third_party/go/tailscale.com@v1.104.0/tstest/tailmac/LICENSE/LICENSE.txt"
+      "third_party/go/tailscale.com@v1.106.7/LICENSE",
+      "third_party/go/tailscale.com@v1.106.7/PATENTS",
+      "third_party/go/tailscale.com@v1.106.7/derp/xdp/headers/LICENSE.BSD-2-Clause",
+      "third_party/go/tailscale.com@v1.106.7/license_test.go",
+      "third_party/go/tailscale.com@v1.106.7/tempfork/spf13/cobra/LICENSE.txt",
+      "third_party/go/tailscale.com@v1.106.7/tstest/tailmac/LICENSE/LICENSE.txt"
     ],
     "license_hints": [
       "BSD-2-Clause",
@@ -8311,11 +8323,11 @@
   {
     "ecosystem": "npm",
     "name": "@electron/packager",
-    "version": "20.3.0",
+    "version": "20.3.1",
     "scope": "desktop build tooling",
     "declared_license": "BSD-2-Clause",
     "notices": [
-      "third_party/npm/@electron/packager@20.3.0/LICENSE"
+      "third_party/npm/@electron/packager@20.3.1/LICENSE"
     ]
   },
   {
@@ -8351,11 +8363,11 @@
   {
     "ecosystem": "npm",
     "name": "@isaacs/nonrecursive-glob-match",
-    "version": "1.1.0",
+    "version": "1.1.15",
     "scope": "desktop build tooling",
     "declared_license": "BlueOak-1.0.0",
     "notices": [
-      "third_party/npm/@isaacs/nonrecursive-glob-match@1.1.0/LICENSE.md"
+      "third_party/npm/@isaacs/nonrecursive-glob-match@1.1.15/LICENSE.md"
     ]
   },
   {
@@ -8411,11 +8423,11 @@
   {
     "ecosystem": "npm",
     "name": "brace-expansion",
-    "version": "5.0.13",
+    "version": "5.1.6",
     "scope": "desktop build tooling",
     "declared_license": "MIT",
     "notices": [
-      "third_party/npm/brace-expansion@5.0.13/LICENSE"
+      "third_party/npm/brace-expansion@5.1.6/LICENSE"
     ]
   },
   {
@@ -8431,11 +8443,11 @@
   {
     "ecosystem": "npm",
     "name": "cross-spawn",
-    "version": "7.0.6",
+    "version": "7.1.2",
     "scope": "desktop build tooling",
     "declared_license": "MIT",
     "notices": [
-      "third_party/npm/cross-spawn@7.0.6/LICENSE"
+      "third_party/npm/cross-spawn@7.1.2/LICENSE"
     ]
   },
   {
@@ -8519,11 +8531,11 @@
   {
     "ecosystem": "npm",
     "name": "glob",
-    "version": "14.0.4",
+    "version": "15.0.21",
     "scope": "desktop build tooling",
     "declared_license": "BlueOak-1.0.0",
     "notices": [
-      "third_party/npm/glob@14.0.4/LICENSE.md"
+      "third_party/npm/glob@15.0.21/LICENSE.md"
     ]
   },
   {
@@ -8568,32 +8580,12 @@
   },
   {
     "ecosystem": "npm",
-    "name": "lru-cache",
-    "version": "11.5.3",
-    "scope": "desktop build tooling",
-    "declared_license": "BlueOak-1.0.0",
-    "notices": [
-      "third_party/npm/lru-cache@11.5.3/LICENSE.md"
-    ]
-  },
-  {
-    "ecosystem": "npm",
     "name": "minimatch",
-    "version": "11.0.8",
+    "version": "11.0.33",
     "scope": "desktop build tooling",
     "declared_license": "BlueOak-1.0.0",
     "notices": [
-      "third_party/npm/minimatch@11.0.8/LICENSE.md"
-    ]
-  },
-  {
-    "ecosystem": "npm",
-    "name": "minipass",
-    "version": "7.1.3",
-    "scope": "desktop build tooling",
-    "declared_license": "BlueOak-1.0.0",
-    "notices": [
-      "third_party/npm/minipass@7.1.3/LICENSE.md"
+      "third_party/npm/minimatch@11.0.33/LICENSE.md"
     ]
   },
   {
@@ -8619,11 +8611,11 @@
   {
     "ecosystem": "npm",
     "name": "path-scurry",
-    "version": "3.0.0",
+    "version": "4.1.8",
     "scope": "desktop build tooling",
     "declared_license": "BlueOak-1.0.0",
     "notices": [
-      "third_party/npm/path-scurry@3.0.0/LICENSE.md"
+      "third_party/npm/path-scurry@4.1.8/LICENSE.md"
     ]
   },
   {
@@ -8699,11 +8691,11 @@
   {
     "ecosystem": "npm",
     "name": "semver",
-    "version": "7.8.5",
+    "version": "7.8.6",
     "scope": "desktop build tooling",
     "declared_license": "ISC",
     "notices": [
-      "third_party/npm/semver@7.8.5/LICENSE"
+      "third_party/npm/semver@7.8.6/LICENSE"
     ]
   },
   {
