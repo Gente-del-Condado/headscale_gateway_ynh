@@ -13,7 +13,7 @@
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
     <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">◇</span> Headscale Gateway</a>
-    <div class="header-links"><span>Manual · 1.4.20</span><a href="https://github.com/Gente-del-Condado/headscale_gateway_ynh/tree/upstream-source">Repositorio ↗</a></div>
+    <div class="header-links"><span>Manual · 1.4.21</span><a href="https://github.com/Gente-del-Condado/headscale_gateway_ynh/tree/upstream-source">Repositorio ↗</a></div>
   </header>
   <div class="layout">
     <aside class="sidebar">
@@ -160,6 +160,61 @@
     <main id="contenido" tabindex="-1">
       <p class="breadcrumb"><a href="index.html">Manual</a><span aria-hidden="true"> / </span>Estado de la siguiente entrega</p>
       <article class="prose"><h1 id="estado-de-desarrollo-y-siguiente-entrega">Estado de desarrollo y siguiente entrega</h1>
+<h2 id="1421-mantenimiento-de-dependencias">1.4.21: mantenimiento de dependencias</h2>
+<p>Actualiza Tailscale/tsnet de 1.104.0 a 1.106.7. El cliente VPN está integrado
+en el ejecutable del Gateway; actualizar el cliente Tailscale del anfitrión no
+cambia esta biblioteca. No se modifican las funciones, API, rutas ni formatos
+de persistencia del proyecto. Se recompilan motor e instaladores comunes.</p>
+<p>Las trece alertas abiertas de Dependabot corresponden a las herramientas npm
+de la bandeja. Se actualiza el empaquetador a 20.3.1, cross-spawn a 7.1.2,
+semver a 7.8.6, glob a 15.0.21, minimatch a 11.0.33 y
+@isaacs/nonrecursive-glob-match a 1.1.15. Electron 45.0.0 y el lock de sus
+fuentes permanecen iguales. La auditoría npm completa devuelve cero avisos.</p>
+<p>La comprobación Go detectó además seis avisos en la biblioteca estándar y
+x/net. Se compila con Go 1.27.5, x/net 0.64.0 y x/crypto 0.60.0.
+Pasan la verificación completa, la auditoría Go por módulos y símbolos sin
+avisos, las 26 pruebas del controlador de releases, 31 de la tienda HA y 14
+de F-Droid, y el manual estricto (51 páginas, 3308 enlaces locales). Se han
+empaquetado las bandejas Linux/Windows. Android compila ambos motores y su APK
+F-Droid sin firmar; Lint no tiene errores, aunque conserva avisos existentes.
+No había tablet conectada y no se atribuye una prueba física a esa compilación.</p>
+<p>Un Headscale 0.29.7 aislado acepta dos clientes tsnet 1.106.7: pasan registro,
+TCP, UDP y reconexión conservando la identidad. La prueba ACME DNS-01 con
+Technitium verifica emisión y renovación de nodo y wildcard y limpieza de TXT.</p>
+<p>La VM YunoHost amd64 se arrancó una sola vez con su kernel anterior 6.1.0-54,
+sin modificar RAM, CPU ni red. Pasó la actualización real 1.4.20~ynh1 a
+1.4.21~ynh1: seis servicios, 37 ajustes, nueve plantillas, cinco metadatos
+cifrados y los seis archivos privados existentes, incluida la clave maestra,
+conservaron su contenido; también startup.json y sus permisos. SQLite íntegra,
+panel y API correctos, autorización NSS/proxy y bloqueos negativos comprobados,
+nginx válido y HTTPS con la CA preexistente. No se inició sesión interactiva
+en el navegador y esa instalación de laboratorio no está conectada a la VPN.
+El candidato usa los mismos recursos y SHA-256 mediante loopback mientras no
+existe su release pública. El primer intento falló por una ruta del servidor
+temporal y se revirtió; el segundo completó la actualización sin adaptar APT
+ni los scripts del paquete. La aceptación Windows nativa y la comprobación del
+contenedor HA son requisitos adicionales de la revisión antes de publicar;
+sus resultados se consultan en el flujo público de validación del candidato.
+Las solicitudes Dependabot de GitHub sirven como referencia; no se fusionan
+en el espejo. La entrega requiere solicitud de fusión en Forgejo. Play Store
+permanece solo preparado.</p>
+<h2 id="1420-donativos-ko-fi-publicados">1.4.20: donativos Ko-fi publicados</h2>
+<p>Acerca de → Donativos enlaza a <code>https://ko-fi.com/gentedelcondado</code> con un enlace
+HTML del panel común. Android utiliza su apertura de enlaces externos existente.
+No se incorporan widgets, credenciales ni procesamiento de pagos. Incluye el
+texto en español e inglés y la explicación en el manual. Se prepara la versión
+común 1.4.20, publicada por la solicitud #53 de Forgejo. El compilador se inició
+manualmente por autorización del usuario tras retrasarse la consulta programada.</p>
+<p>La entrega combinada con main supera la verificación completa, 26 pruebas del
+controlador público y 31 de la tienda, además del manual estricto (51 páginas y
+3306 enlaces locales). Se han verificado las 24 descargas públicas, la firma APK,
+fuentes con Ko-fi, versiones de paquetes y tiendas, GHCR amd64/arm64 y ambas webs
+del manual. F-Droid encontró un 403 por límite anónimo de API: su controlador
+utiliza ahora GITHUB_TOKEN solo para la API propia y lo retira en redirecciones.
+Pasan 14 pruebas del controlador F-Droid; el índice se valida tras desplegar.</p>
+<p>Validación: verificación completa correcta (102 pruebas Python, 43 del panel,
+5 de escritorio, pruebas Go, vet y compilación), referencia e i18n actualizados,
+manual estricto y 3302 enlaces locales correctos.</p>
 <h2 id="tienda-f-droid-propia-publicada">Tienda F-Droid propia publicada</h2>
 <p>Se añade un controlador independiente en <code>packaging/fdroid-store/</code>, exportable a
 <code>Gente-del-Condado/Mis_app_fdroid</code>. Recoge únicamente releases públicas completas,
@@ -340,6 +395,10 @@ no debe confundirse la preparación local con la migración ya activada.</p></ar
     </main>
     <aside class="page-toc">
       <nav aria-label="En esta página"><p>En esta página</p><ul>
+        
+          <li><a href="#1421-mantenimiento-de-dependencias">1.4.21: mantenimiento de dependencias</a></li>
+        
+          <li><a href="#1420-donativos-ko-fi-publicados">1.4.20: donativos Ko-fi publicados</a></li>
         
           <li><a href="#tienda-f-droid-propia-publicada">Tienda F-Droid propia publicada</a></li>
         
