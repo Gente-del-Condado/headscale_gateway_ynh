@@ -228,6 +228,19 @@ necesita repetirla para cada versión normal de la aplicación.</p>
 o las guías del principal. No se mueve una etiqueta para corregir automatización.
 Una publicación parcial requiere revisar los resultados originales y completar
 su recuperación; no recompilar para sustituir archivos ya distribuidos.</p>
+<h3 id="compatibilidad-del-entorno-de-pruebas-de-home-assistant">Compatibilidad del entorno de pruebas de Home Assistant</h3>
+<p>Las matrices Core 2026.10.4 y 2026.11.0 usan <code>habluetooth==7.1.2</code>, igual que
+sus manifiestos oficiales de Bluetooth. La restricción figura tanto en los
+requisitos de pruebas como en el workflow público: este último también debe
+poder verificar etiquetas publicadas antes de fijar esa dependencia. No se
+saltan las fixtures ni se cambian los fuentes de una etiqueta ya publicada.</p>
+<p>La primera ejecución programada de 1.4.21 detectó una incompatibilidad del
+entorno descargado, antes de ejecutar los casos de la integración. También
+detectó que la imagen Debian conservaba un Go anterior al mínimo del motor;
+ahora su etiqueta se obtiene de <code>src/go.mod</code>, sin descargar otro compilador
+durante la prueba. La corrección
+del controlador vuelve a activar el recorrido por su evento <code>push</code> habitual;
+no requiere mover la etiqueta, lanzar ni reintentar un flujo manualmente.</p>
 <h3 id="secretos-del-control-público">Secretos del control público</h3>
 <p>Los siguientes secretos se guardan en Actions de <strong>headscale_gateway_releases</strong>:</p>
 <ul>
@@ -289,7 +302,16 @@ commits y notas; los informes privados se archivan fuera del árbol de desarroll
 nginx/NSS en contenedor son complementarias; no equivalen a repetir package_check
 o la actualización de una instalación real con datos y secretos. No ejecutes
 máquinas virtuales ni compilaciones grandes en el Linux del usuario.</p>
-<h2 id="pivigia-y-jacksignal">PiVigia y JackSignal</h2>
+<h2 id="cierre-de-credenciales-de-la-tienda">Cierre de credenciales de la tienda</h2>
+<p>JackSignal y PiVigia ya se consumen desde sus públicos, con lectura anónima y
+GITHUB_TOKEN del destino. Se retira <code>sync-forgejo.yml</code> de Mis_app_ha y de esta
+plantilla; <code>FORGEJO_APPS_READ_TOKEN</code> y <code>DISTRIBUTION_TOKEN</code> de la tienda dejan de
+ser necesarios. PGM usa también su consumidor público autónomo.</p>
+<p>Gateway conserva <code>PUBLICATION_TOKEN</code>: sus seis destinos y la retención todavía
+lo requieren. No revocar la firma Android, el índice F-Droid ni accesos de copias.
+Las claves SSH de espejos privados y sus tokens exclusivos de lectura siguen
+vigentes. La CI privada permanece desactivada.</p>
+<h2 id="pivigia-y-jacksignal-recorrido-histórico-sustituido">PiVigia y JackSignal (recorrido histórico sustituido)</h2>
 <p>Forgejo conserva los dos principales privados y GitHub sus espejos. La tienda
 pública consulta el SHA de main y ejecuta calidad sin credenciales antes de
 preparar aplicaciones e integraciones. Las distribuciones dedicadas y
@@ -385,7 +407,9 @@ archivos ya publicados. La reversión no habilita Actions privadas.</p></article
         
           <li><a href="#descargas-públicas-y-nuevos-paquetes-linux">Descargas públicas y nuevos paquetes Linux</a></li>
         
-          <li><a href="#pivigia-y-jacksignal">PiVigia y JackSignal</a></li>
+          <li><a href="#cierre-de-credenciales-de-la-tienda">Cierre de credenciales de la tienda</a></li>
+        
+          <li><a href="#pivigia-y-jacksignal-recorrido-histórico-sustituido">PiVigia y JackSignal (recorrido histórico sustituido)</a></li>
         
           <li><a href="#imágenes-precompiladas-de-home-assistant">Imágenes precompiladas de Home Assistant</a></li>
         
